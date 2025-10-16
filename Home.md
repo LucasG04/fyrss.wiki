@@ -116,7 +116,13 @@ PORT=8080
 RSS_FEED_INTERVAL_MS=3600000
 ```
 
-### 3. Start the stack:
+### 3. Create `./db-init/create_db.sql` file:
+
+```sql
+CREATE DATABASE fyrss;
+```
+
+### 4. Start the stack:
 
 ```bash
 docker compose up -d
