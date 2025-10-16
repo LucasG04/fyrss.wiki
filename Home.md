@@ -42,7 +42,7 @@ It consists of:
 
 ---
 
-## 🐳 Quick Start with Docker Compose
+## Quick Start with Docker Compose
 
 The easiest way to deploy the complete FY RSS stack:
 
