@@ -92,6 +92,7 @@ services:
       - "4000:4000"
     environment:
       - API_URL=/api
+      - NG_ALLOWED_HOSTS=rss.example.com # comma-separated hostnames it is served under
     depends_on:
       - server
     networks:
