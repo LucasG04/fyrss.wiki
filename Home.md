@@ -3,8 +3,8 @@
 **FY RSS** (For You RSS) is a modern, minimalistic RSS feed aggregator that curates and displays articles from your favorite sources — with a focus on speed, personalization, and a clean reading experience.
 
 It consists of:
-- [fyrss-server](https://github.com/LucasG04/fyrss-server) — A lightweight Go backend that fetches, parses, and manages RSS feeds and articles.
-- [fyrss-web](https://github.com/LucasG04/fyrss-web) — An Angular frontend that provides an intuitive and responsive user interface.
+- [fyrss-server](https://github.com/LucasG04/fyrss/tree/main/server) — A lightweight Go backend that fetches, parses, and manages RSS feeds and articles.
+- [fyrss-web](https://github.com/LucasG04/fyrss/tree/main/web) — An Angular frontend that provides an intuitive and responsive user interface.
 
 ---
 
